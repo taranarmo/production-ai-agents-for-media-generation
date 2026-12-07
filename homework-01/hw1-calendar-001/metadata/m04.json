@@ -1,0 +1,18 @@
+{
+  "id": "m04",
+  "month": "April",
+  "theme": "Renewal",
+  "quote": "Let go of what held you back and make room for new growth.",
+  "seed": 104,
+  "prompt": "Fine-art landscape illustration of a winding stone path beneath blooming cherry blossom trees beside a misty mirror-still lake, gentle morning light filtering through pink petals, vibrant emerald hills in the distance, serene painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m04_april.png",
+  "sha256": "92ad01b4a8abcc8144afc73fbf5dea027fea755d7f671be70e5dc4456c285d8d",
+  "bytes": 2016096,
+  "latency_s": 0.644,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

@@ -1,0 +1,35 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "modality": "Image",
+  "run_mode": "Job",
+  "gpu": "H100",
+  "platform": "gpu-h100-sxm",
+  "region": "eu-north1",
+  "billing": "preemptible",
+  "n": 12,
+  "price_per_hour_usd": 0.9,
+  "startup_s": 169.751,
+  "load_s": 85.99,
+  "first_s": 5.963,
+  "median_gen_s": 0.6435,
+  "api_price_usd": 0.03,
+  "rate_usd_per_s": 0.00025,
+  "marginal_compute_usd": 0.000160875,
+  "fixed_run_usd": 0.06393525,
+  "projected_compute_usd_per_asset": {
+    "1": 0.064096125,
+    "12": 0.005488812500000001,
+    "100": 0.0008002275,
+    "1000": 0.00022481025
+  },
+  "breakeven_assets": 3,
+  "homework_answers": {
+    "q1_idea": "A 12-month motivational wall calendar featuring cohesive fine-art seasonal landscapes (from January sunrise to December aurora), paired with original motivational quotes. I chose this topic because a 12-asset calendar naturally fits one batch GPU run and can scale into a personalized media factory in later modules.",
+    "q2_model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "q3_modality": "Image",
+    "q4_run_mode": "Job",
+    "q5_gpu": "H100",
+    "q6_median_gen_s": 0.643,
+    "q7_projected_cost_n1000_usd": 0.000225
+  }
+}

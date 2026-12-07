@@ -1,0 +1,18 @@
+{
+  "id": "m05",
+  "month": "May",
+  "theme": "Curiosity",
+  "quote": "Follow the open horizon and discover what lies beyond your comfort zone.",
+  "seed": 105,
+  "prompt": "Fine-art landscape illustration of sunlit emerald highlands carpeted with golden wildflowers, a narrow trail ascending toward sweeping sunlit ridges and dramatic cumulus clouds, crisp spring light, expansive composition, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m05_may.png",
+  "sha256": "9f11b800943dad3760cc72314cb3d3cc6367015f1083d27e009999668dd2e06a",
+  "bytes": 2076195,
+  "latency_s": 0.643,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

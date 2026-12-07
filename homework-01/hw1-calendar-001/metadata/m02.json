@@ -1,0 +1,18 @@
+{
+  "id": "m02",
+  "month": "February",
+  "theme": "Quiet Resilience",
+  "quote": "Strength grows silently beneath the frost before anyone sees the bloom.",
+  "seed": 102,
+  "prompt": "Fine-art landscape illustration of a sunlit frozen waterfall in a tranquil birch forest, warm amber morning rays glistening on translucent icicles and mossy stones, crisp winter air, delicate snowdrops peeking through snow, serene painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m02_february.png",
+  "sha256": "4895a68eb3845c11cde2e2125f02a6d405e00a42f26c65a5cb1802338b026c5c",
+  "bytes": 2134314,
+  "latency_s": 0.648,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

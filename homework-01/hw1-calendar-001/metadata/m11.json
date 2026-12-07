@@ -1,0 +1,18 @@
+{
+  "id": "m11",
+  "month": "November",
+  "theme": "Gratitude",
+  "quote": "Pause in the stillness to appreciate how far you have traveled.",
+  "seed": 111,
+  "prompt": "Fine-art landscape illustration of a cozy timber lookout cabin beside a quiet highland tarn at twilight, warm amber lantern light reflecting on dark ripples, slate-blue mountains dusted with early snow under a soft violet sky, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m11_november.png",
+  "sha256": "c585d709c383c7fdd354823b4393c36e4fe8c944479da3c3d65e7ea915234fbf",
+  "bytes": 1633895,
+  "latency_s": 0.642,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

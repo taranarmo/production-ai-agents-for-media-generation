@@ -1,0 +1,11 @@
+# Pinned runtime dependencies for the Homework 1 Sana batch worker (homework-01/Dockerfile).
+# PyTorch and torchvision come from the CUDA base image.
+diffusers==0.39.0
+transformers==5.13.1
+accelerate==1.14.0
+sentencepiece==0.2.1
+protobuf==6.33.0
+pillow==12.2.0
+pydantic==2.14.3
+typer==0.29.1
+rich==15.0.0

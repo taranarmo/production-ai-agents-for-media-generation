@@ -1,0 +1,18 @@
+{
+  "id": "m10",
+  "month": "October",
+  "theme": "Adaptability",
+  "quote": "Change is just another season painting the landscape in richer colors.",
+  "seed": 110,
+  "prompt": "Fine-art landscape illustration of a winding woodland trail blanketed with fallen copper and scarlet leaves, towering misty redwood and oak forest glowing in warm golden-hour sunbeams, serene atmosphere, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m10_october.png",
+  "sha256": "3175fbed810b1187cf5bf2f884f69ce5c71883608094aa10d7b846e61c727279",
+  "bytes": 1913205,
+  "latency_s": 0.644,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}
