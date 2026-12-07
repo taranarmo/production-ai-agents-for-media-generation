@@ -1,0 +1,18 @@
+{
+  "id": "m01",
+  "month": "January",
+  "theme": "Fresh Beginnings",
+  "quote": "Every crisp dawn is a blank canvas waiting for your first bold step.",
+  "seed": 101,
+  "prompt": "Fine-art landscape illustration of a serene snow-covered alpine valley at dawn, soft golden sunrise light breaking over distant jagged peaks, a solitary winding footpath in fresh snow beside frost-kissed pine trees, calm atmospheric mist, rich painterly detail, 35mm wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m01_january.png",
+  "sha256": "63235bacfc8b74a440aa8d9ea91d54545bbb0f18b231e0be7f0d016060770e9d",
+  "bytes": 2024792,
+  "latency_s": 5.963,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

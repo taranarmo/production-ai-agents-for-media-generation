@@ -1,0 +1,18 @@
+{
+  "id": "m07",
+  "month": "July",
+  "theme": "Courage",
+  "quote": "Stand tall against the tide and let the storm teach you balance.",
+  "seed": 107,
+  "prompt": "Fine-art landscape illustration of dramatic coastal cliffs overlooking a deep sapphire ocean at sunset, warm golden light illuminating crashing sea spray and a distant solitary lighthouse on a rocky headland, bold atmospheric clouds, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m07_july.png",
+  "sha256": "02a0722fc3e0d3809c9449180395056db3f5cacf1992f7c014ddd065568184a6",
+  "bytes": 1606284,
+  "latency_s": 0.644,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

@@ -1,0 +1,18 @@
+{
+  "id": "m12",
+  "month": "December",
+  "theme": "Wonder",
+  "quote": "Even in the longest night, steady stars guide the next journey.",
+  "seed": 112,
+  "prompt": "Fine-art landscape illustration of a clear winter night sky ablaze with vibrant emerald and violet aurora borealis above snow-laden evergreens and a frozen fjord, starlight sparkling on untouched snow, awe-inspiring serenity, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m12_december.png",
+  "sha256": "4efcec11ea1d2bb58854fa34dfb1e11afe816aacc2f3ff48ef62ea40821929ec",
+  "bytes": 1884283,
+  "latency_s": 0.642,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

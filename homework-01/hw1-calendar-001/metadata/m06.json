@@ -1,0 +1,18 @@
+{
+  "id": "m06",
+  "month": "June",
+  "theme": "Clarity",
+  "quote": "When the sky clears, even the steepest climb reveals its path.",
+  "seed": 106,
+  "prompt": "Fine-art landscape illustration of a crystal-clear turquoise alpine lake reflecting sunlit granite mountain peaks at high noon, wildflowers along a wooden dock in the foreground, crisp summer light and deep cobalt sky, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m06_june.png",
+  "sha256": "5ce14e545002da293b107d42bfabf5381725add566bc88e601ef7dc5fd61aa70",
+  "bytes": 2111277,
+  "latency_s": 0.642,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

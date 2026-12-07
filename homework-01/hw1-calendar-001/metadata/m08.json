@@ -1,0 +1,18 @@
+{
+  "id": "m08",
+  "month": "August",
+  "theme": "Focus",
+  "quote": "Channel the heat of effort into work that endures.",
+  "seed": 108,
+  "prompt": "Fine-art landscape illustration of rolling golden wheat fields and lavender rows stretching toward distant hazy blue hills under warm late-afternoon sun, long tranquil shadows, peaceful rural horizon, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m08_august.png",
+  "sha256": "80b57ebe8cf9bffb1e9f179d3e7e851a510dd08abcac596e171c876360584b17",
+  "bytes": 1724223,
+  "latency_s": 0.643,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

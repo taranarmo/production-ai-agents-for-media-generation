@@ -1,0 +1,18 @@
+{
+  "id": "m09",
+  "month": "September",
+  "theme": "Harvest",
+  "quote": "Reap the patience you planted in quieter seasons.",
+  "seed": 109,
+  "prompt": "Fine-art landscape illustration of an ancient stone bridge arching over a calm river surrounded by early autumn maples and birches turning amber and crimson, soft morning mist rising from the water, warm golden light, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m09_september.png",
+  "sha256": "6e4003794d569d3fdb37bdf52813d042a887f0473dbfe7f3a15ad4663ea3df91",
+  "bytes": 2192538,
+  "latency_s": 0.643,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}

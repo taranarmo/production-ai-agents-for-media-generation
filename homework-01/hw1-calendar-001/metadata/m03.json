@@ -1,0 +1,18 @@
+{
+  "id": "m03",
+  "month": "March",
+  "theme": "Momentum",
+  "quote": "Small consistent steps turn thawing streams into unstoppable rivers.",
+  "seed": 103,
+  "prompt": "Fine-art landscape illustration of a rushing mountain stream winding through an early spring meadow, melting snow along rocky banks, first pale green shoots and crocus blossoms glowing in warm morning sunlight, soft clouds above rolling hills, rich painterly style, wall calendar art. No text, no letters, no words, no watermarks, no signatures.",
+  "file": "images/m03_march.png",
+  "sha256": "c08afdc6222d3ac259dedcba6cf7faad0a15e6e24b1d806aa374b8dfbdb5cac6",
+  "bytes": 1677836,
+  "latency_s": 0.645,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5
+}
